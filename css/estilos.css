@@ -1,0 +1,145 @@
+/* Estilos del sitio web Aprender Juntos */
+* {
+    box-sizing: border-box;
+    margin: 0;
+    padding: 0;
+    scroll-behavior: smooth;
+}
+
+body {
+    font-family: Arial, Helvetica, sans-serif;
+    line-height: 1.7;
+    color: #263238;
+    background: #f3f7fa;
+}
+
+.encabezado {
+    padding: 48px 20px;
+    text-align: center;
+    color: white;
+    background: linear-gradient(135deg, #145b78, #55a9bd);
+}
+
+.encabezado h1 {
+    margin-bottom: 8px;
+    font-size: clamp(2rem, 5vw, 2.8rem);
+}
+
+.menu {
+    position: sticky;
+    top: 0;
+    z-index: 10;
+    display: flex;
+    flex-wrap: wrap;
+    justify-content: center;
+    gap: 10px 26px;
+    padding: 15px;
+    background: #10475e;
+}
+
+.menu a {
+    color: white;
+    font-weight: bold;
+    text-decoration: none;
+}
+
+.menu a:hover,
+.menu a:focus {
+    color: #ffdf8a;
+    text-decoration: underline;
+}
+
+.contenedor {
+    width: min(1100px, 92%);
+    margin: 28px auto;
+}
+
+.seccion {
+    margin-bottom: 25px;
+    padding: 30px;
+    border-radius: 12px;
+    background: white;
+    box-shadow: 0 3px 12px rgba(20, 55, 70, 0.08);
+}
+
+h2 {
+    margin-bottom: 14px;
+    color: #145b78;
+}
+
+p {
+    margin-bottom: 12px;
+}
+
+ul {
+    padding-left: 25px;
+}
+
+li {
+    margin-bottom: 9px;
+}
+
+.imagen-proyecto {
+    display: block;
+    width: 100%;
+    max-width: 780px;
+    height: auto;
+    margin: 20px auto 8px;
+    border-radius: 10px;
+}
+
+figcaption {
+    text-align: center;
+    color: #52636b;
+    font-size: 0.9rem;
+}
+
+.aviso {
+    margin-bottom: 25px;
+    padding: 22px;
+    border-left: 6px solid #1683a0;
+    border-radius: 8px;
+    background: #e2f3f7;
+}
+
+.video-contenedor {
+    position: relative;
+    width: 100%;
+    max-width: 780px;
+    margin: 20px auto 0;
+    aspect-ratio: 16 / 9;
+}
+
+.video-contenedor iframe {
+    position: absolute;
+    width: 100%;
+    height: 100%;
+    border: 0;
+    border-radius: 10px;
+}
+
+.datos-contacto a {
+    color: #126b8b;
+    overflow-wrap: anywhere;
+}
+
+.pie {
+    padding: 25px 15px;
+    text-align: center;
+    color: white;
+    background: #10475e;
+}
+
+.pie p {
+    margin: 5px 0;
+}
+
+@media (max-width: 600px) {
+    .seccion {
+        padding: 21px;
+    }
+
+    .menu {
+        gap: 8px 15px;
+    }
+}
